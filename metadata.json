@@ -1,0 +1,6 @@
+{
+  "name": "LensMaster 3D Camera Prompt Helper",
+  "description": "Interactive 3D camera tool for generating shot sizes and camera angle descriptions for AI image prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
